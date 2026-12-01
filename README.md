@@ -1,1 +1,1 @@
-On of the Wizards of the Cyber Realm
+One of the Wizards of the Cyber Realm
